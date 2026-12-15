@@ -1,0 +1,69 @@
+# A09 · 同口径数据识别与冲突分组 — 受控对照实验
+
+判断两条跨来源的行业数据是"同一事实"、"同口径冲突"、"不同口径"还是"信息不足"——按来源 URL 去重、按数值去重、按复合口径（主体、指标、期间、地域、产品、渠道等）识别，哪种更准？
+
+本仓库是一个完整的受控对照实验：280 条合成记录、120 个人工标注记录对、12 个多记录案例，在同一批冻结输入上运行三种方法，用同一套金标准独立评价，并附跨章节复用一致性模拟（R0/R1）。
+
+## 主结果（冻结输入 · 2026-12-11）
+
+| 方法 | Macro-F1 | 误合并 | 漏分组 | 冲突召回 |
+|---|---:|---:|---:|---:|
+| URL 基线（按链接归组） | 0.162 | 1.7% | 100% | 0% |
+| 数值基线（只比数值） | 0.324 | 60% | 50% | 0% |
+| **复合口径（先口径后数值）** | **1.000** | 0% | 0% | 100% |
+
+**结论：** URL 可用于定位来源，但不足以单独判定记录属于同一业务事实；数值相同也不代表口径相同；业务口径字段是数值比较的必要前提。
+
+**边界（重要）：** 样本为合成数据，且复合口径方法按其自身规则构造样本——其 1.000 只能说明"流程在构造样本上按预期运行"（字段与标签一致性上界），**不构成真实业务准确率**。真实材料中的字段缺失、主体/指标别名、单位换算、历史修订等情形的验证，见评估报告第六节"下一步"。
+
+## 目录结构
+
+| 目录 | 内容 |
+|---|---|
+| `method/` | 实验方法：三模式对照器 `scripts/compare.py`、独立评价器 `scripts/evaluate.py`、输入输出契约 `CONTRACT.md`、12 项单元测试、12 对校准样例 |
+| `samples/` | 冻结样本：`sample-input.json`（不含答案）、`gold-labels.json`（金标准）、标注规则 `annotation-guide.md`、可复现生成脚本与只读自检脚本 |
+| `results/` | 结论：评估报告、逐对结果表（`comparison-results.xlsx`）、三模式预测 `predictions.json`、评价输出 `evaluation.json`、跨章节复用模拟 `reuse-results.json` |
+
+## 复现步骤
+
+Python 3.10+，仅标准库（重建样本需 openpyxl）。
+
+```powershell
+# 1) 校验冻结样本：哈希、配额、引用与金标准对齐
+cd samples
+python scripts/verify_package.py
+
+# 2) 在冻结输入上运行三模式（输出已存在时拒绝覆盖）
+python ../method/scripts/compare.py --input sample-input.json --mode all --output pred.json
+
+# 3) 用金标准独立评价
+python ../method/scripts/evaluate.py --predictions pred.json --gold gold-labels.json --output eval.json
+
+# 4) 方法单元测试（12 项）
+cd ../method
+python -m unittest discover -s tests -v
+```
+
+预测文件记录 `input_sha256` 与 `rule_version`，可追溯运行对象；`sample-input.json` 与 `gold-labels.json` 以 SHA256 冻结（见 `samples/sample-manifest.json`），任何改动必须升版本重建。
+
+## 实验设计要点
+
+- **金标准隔离**：实验运行方只获取输入（并剥离构造意图元数据），金标准由评价方独立持有，运行前不得读取答案调参。
+- **公平对照**：三模式接收完全相同的输入；URL/数值基线不得额外使用复合口径；精确点值比较，不做同义词推断、单位换算与舍入容差。
+- **不自动裁决**：同口径异值只标记为未决冲突并要求人工复核，永不自动选值；未知不与未知匹配。
+- **跨章节复用模拟（R0/R1）**：R0 各章节独立选数出现 1/24 不一致；R1 共享口径与审核状态，未决冲突两侧保留冲突状态、不发布单一点值——机制演示，非业务收益证明。
+
+## 同工作台其他发布
+
+- [report-workbench](https://github.com/Gnomeshgh0714/report-workbench) — 报告工作台调度与元素交付 Skill
+- [scenario-depth-element](https://github.com/Gnomeshgh0714/scenario-depth-element) — 场景化应用深度元素
+- [industry-cluster-element](https://github.com/Gnomeshgh0714/industry-cluster-element) — 产业集群地图元素
+- [interview-gapmap-element](https://github.com/Gnomeshgh0714/interview-gapmap-element) — 专家访谈缺口映射元素
+
+## 去品牌化说明（2026-12-15）
+
+本仓库由内部课题"A09 同口径数据识别与冲突分组"的四人分工交付包（A 方法与实验设计 / B 样本构造与标注 / C 运行 / D 评估）汇总去品牌化而来：机构名与内部称呼已移除。全部数据为合成样本（URL 均为 `example.invalid` 保留域），不含任何真实业务数据或客户信息；实验协议中"运行方不得读取金标准"的隔离要求记录于 `method/CONTRACT.md` 与 `samples/annotation-guide.md`，本公开仓库为最终结论版，故金标准随仓库发布。
+
+## 许可
+
+MIT — 见 [LICENSE](LICENSE)。

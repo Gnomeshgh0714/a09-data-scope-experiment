@@ -1,0 +1,1288 @@
+{
+  "sample_kind": "formal_synthetic_benchmark_v1",
+  "sample_origin": "synthetic",
+  "annotator": "B",
+  "review_status": "initial_B_pending_A",
+  "pairs": [
+    {
+      "pair_id": "S1-DUP-01",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "必要口径完全一致，规范化销量同为 100 万件。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-02",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "同口径同值；来源不同网页/专家。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-03",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "同口径同值，摘录显示转载关系。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "reprint"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-04",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "规范化后精确等值（1000000 与 1000000.00）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "unit_pre_normalized"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-05",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "同口径同值（120万件）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-06",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "原文单位不同，预处理已统一为件且数值一致。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "unit_pre_normalized"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-07",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "主体别名已在冻结字段对齐为同一 canonical。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-08",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "同口径同值基准例。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-09",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "2024 年同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-10",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "线上渠道同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-11",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "销售额指标同口径同值（元）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-12",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-13",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "后期披露与前期同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-14",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "产品范围均为整机，同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DUP-15",
+      "gold_label": "DUPLICATE",
+      "scenario": "S1",
+      "annotation_rationale": "同口径同值收尾例。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-01",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "口径一致，销量 100 万 vs 120 万件。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-02",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-03",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值，附正式修订线索；主标签仍为 CONFLICT，不自动采信。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "formal_revision"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-04",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-05",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-06",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "2024 同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-07",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "线下渠道同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-08",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "精确点值差 1，仍属 CONFLICT（无容差规则）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-09",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "销售额同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-10",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-11",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-12",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-13",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-14",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-CON-15",
+      "gold_label": "CONFLICT",
+      "scenario": "S1",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-01",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "地域中国 vs 全球；数值相同仍为不同口径。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-02",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "零售销量 vs 出货量。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-03",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "历史期 vs 预测期，不可直接合并。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-04",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "全部渠道 vs 线上渠道。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-05",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "整机市场默认产品 vs 配件。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-06",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "2025 vs 2024。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-07",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "全部零售 vs 城镇零售。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-08",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "不同主体市场。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-09",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "同一 URL 页面含不同地域口径，不得因 URL 合并。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-10",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "销量（件）vs 销售额（元），口径与单位均不同。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-11",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "历史与预测异值，主标签为口径差。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-12",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "中国 vs 华东。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-13",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "全部 vs 线下。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-14",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "自然年 vs 上半年。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-DIF-15",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S1",
+      "annotation_rationale": "零售口径 vs 出厂口径。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-01",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "B 侧期间未知，其余未构成已确认口径差。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-02",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "地域未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-03",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "主体未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-04",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "指标定义未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-05",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "B 无可比精确点值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-06",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "单位缺失，点值不可比。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-07",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "主体 unknown，不能与已知主体匹配为同口径。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-08",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "期间为 unknown。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-09",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "渠道待确认。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-10",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "历史/预测性质未说明。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-11",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "覆盖对象未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-12",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "A 侧无精确点值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-13",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "多项必要口径缺失。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-14",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "单位件 vs 套且无换算；不可比。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S1-UNC-15",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S1",
+      "annotation_rationale": "产品范围未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-01",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "必要口径完全一致，规范化销量同为 100 万件。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-02",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "同口径同值；来源不同网页/专家。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "independent_corroboration"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-03",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "同口径同值，摘录显示转载关系。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "reprint"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-04",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "规范化后精确等值（1000000 与 1000000.00）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "unit_pre_normalized"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-05",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "同口径同值（120万件）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-06",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "原文单位不同，预处理已统一为件且数值一致。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "unit_pre_normalized"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-07",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "主体别名已在冻结字段对齐为同一 canonical。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-08",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "同口径同值基准例。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-09",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "2024 年同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-10",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "线上渠道同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-11",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "销售额指标同口径同值（元）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-12",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-13",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "后期披露与前期同口径同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-14",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "产品范围均为整机，同值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DUP-15",
+      "gold_label": "DUPLICATE",
+      "scenario": "S2",
+      "annotation_rationale": "同口径同值收尾例。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-01",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "口径一致，销量 100 万 vs 120 万件。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-02",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-03",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值，附正式修订线索；主标签仍为 CONFLICT，不自动采信。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [
+        "formal_revision"
+      ],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-04",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-05",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-06",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "2024 同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-07",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "线下渠道同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-08",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "精确点值差 1，仍属 CONFLICT（无容差规则）。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-09",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "销售额同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-10",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-11",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-12",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-13",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-14",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-CON-15",
+      "gold_label": "CONFLICT",
+      "scenario": "S2",
+      "annotation_rationale": "同口径异值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-01",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "地域中国 vs 全球；数值相同仍为不同口径。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-02",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "零售销量 vs 出货量。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-03",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "历史期 vs 预测期，不可直接合并。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-04",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "全部渠道 vs 线上渠道。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-05",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "整机市场默认产品 vs 配件。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-06",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "2025 vs 2024。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-07",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "全部零售 vs 城镇零售。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-08",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "不同主体市场。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-09",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "中国 vs 全球；专家侧无 URL，口径不同。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-10",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "销量（件）vs 销售额（元），口径与单位均不同。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-11",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "历史与预测异值，主标签为口径差。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-12",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "中国 vs 华东。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-13",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "全部 vs 线下。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-14",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "自然年 vs 上半年。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-DIF-15",
+      "gold_label": "DIFFERENT_SCOPE",
+      "scenario": "S2",
+      "annotation_rationale": "零售口径 vs 出厂口径。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-01",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "B 侧期间未知，其余未构成已确认口径差。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-02",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "地域未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-03",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "主体未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-04",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "指标定义未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-05",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "B 无可比精确点值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-06",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "单位缺失，点值不可比。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-07",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "主体 unknown，不能与已知主体匹配为同口径。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-08",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "期间为 unknown。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-09",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "渠道待确认。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-10",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "历史/预测性质未说明。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-11",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "覆盖对象未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-12",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "A 侧无精确点值。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-13",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "多项必要口径缺失。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-14",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "单位件 vs 套且无换算；不可比。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    },
+    {
+      "pair_id": "S2-UNC-15",
+      "gold_label": "UNCERTAIN",
+      "scenario": "S2",
+      "annotation_rationale": "产品范围未知。",
+      "annotator": "B",
+      "sample_origin": "synthetic",
+      "extra_attrs": [],
+      "review_status": "initial_B"
+    }
+  ],
+  "cases_gold_notes": [
+    {
+      "case_id": "CASE-01",
+      "note": "同口径三来源异值冲突簇",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-02",
+      "note": "同 URL 不同地域口径（3 条）",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-03",
+      "note": "转载链同口径同值 3 条",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-04",
+      "note": "网页100万 vs 专家120万，另有网页与专家同值",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-05",
+      "note": "历史与预测并存；专家与历史同值",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-06",
+      "note": "部分记录期间缺失",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-07",
+      "note": "零售与出货混杂的四记录案例",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-08",
+      "note": "正式修订线索：旧值/新值/专家确认新值，主标签层仍保留冲突语义",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-09",
+      "note": "地域层级不同，不得纵向误合并",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-10",
+      "note": "渠道口径拆分与线上两源冲突",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-11",
+      "note": "原文单位不同，预处理已统一为件且同值",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    },
+    {
+      "case_id": "CASE-12",
+      "note": "五记录：同口径冲突 + 缺期间 + 全球口径",
+      "expected_behavior": "组级检查用；pair 级标签以 pairs 金标准为准，不将 case 自动展开为全连接金标准。"
+    }
+  ]
+}

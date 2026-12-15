@@ -1,0 +1,17 @@
+{
+  "sample_input_sha256": "796cb5614b856290e432545b07f16588387ed43f7a5279b225f4535195b49204",
+  "gold_labels_sha256": "74d80616bdca3aeabce1903c8b7c22511f4189d8fe5e7b4b18deaf736451d38d",
+  "pairs": 120,
+  "records": 280,
+  "cases": 12,
+  "quota": {
+    "S1|DUPLICATE": 15,
+    "S1|CONFLICT": 15,
+    "S1|DIFFERENT_SCOPE": 15,
+    "S1|UNCERTAIN": 15,
+    "S2|DUPLICATE": 15,
+    "S2|CONFLICT": 15,
+    "S2|DIFFERENT_SCOPE": 15,
+    "S2|UNCERTAIN": 15
+  }
+}

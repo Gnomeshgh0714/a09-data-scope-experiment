@@ -1,0 +1,2451 @@
+{
+  "experiment_version": "1.0",
+  "review_fixture_version": "1.0",
+  "sample_origin": "synthetic",
+  "input_sha256": "796cb5614b856290e432545b07f16588387ed43f7a5279b225f4535195b49204",
+  "review_fixture_sha256": "a08ad0a9ec821d709a4e45edb609757589c8fc2989597490fff74cf362b19d2b",
+  "R0_source_preference": {
+    "行业特征": "web",
+    "竞争格局": "expert"
+  },
+  "results": [
+    {
+      "query_id": "CASE-01/C0241/current",
+      "case_id": "CASE-01",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0241",
+          "source_id": "syn-C0241",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9001",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0242",
+          "source_id": "syn-C0242",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9002",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1200000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0243",
+          "source_id": "syn-C0243",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9003",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1100000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1100000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0243",
+            "source_id": "syn-C0243",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9003",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1100000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1100000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0243",
+            "source_id": "syn-C0243",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9003",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1100000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-02/C0244/current",
+      "case_id": "CASE-02",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0244",
+          "source_id": "syn-C0244",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9010",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0244",
+            "source_id": "syn-C0244",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9010",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0244",
+            "source_id": "syn-C0244",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9010",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-02/C0245/current",
+      "case_id": "CASE-02",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "全球",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0245",
+          "source_id": "syn-C0245",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9010",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "5000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "5000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0245",
+            "source_id": "syn-C0245",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9010",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "5000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "5000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0245",
+            "source_id": "syn-C0245",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9010",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "5000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-02/C0246/current",
+      "case_id": "CASE-02",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "华东",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0246",
+          "source_id": "syn-C0246",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9010",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "350000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "350000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0246",
+            "source_id": "syn-C0246",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9010",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "350000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "350000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0246",
+            "source_id": "syn-C0246",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9010",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "350000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-03/C0247/current",
+      "case_id": "CASE-03",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0247",
+          "source_id": "syn-C0247",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9020",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": "疑似转载同一原始出处",
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0248",
+          "source_id": "syn-C0248",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9021",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": "疑似转载同一原始出处",
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0249",
+          "source_id": "syn-C0249",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9022",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": "疑似转载同一原始出处",
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0249",
+            "source_id": "syn-C0249",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9022",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": "疑似转载同一原始出处",
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0249",
+            "source_id": "syn-C0249",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9022",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": "疑似转载同一原始出处",
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-04/C0250/current",
+      "case_id": "CASE-04",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0250",
+          "source_id": "syn-C0250",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9030",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0251",
+          "source_id": "syn-C0251",
+          "source_type": "expert",
+          "url": null,
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1200000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0252",
+          "source_id": "syn-C0252",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9031",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1200000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1200000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0252",
+            "source_id": "syn-C0252",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9031",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1200000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1200000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0251",
+            "source_id": "syn-C0251",
+            "source_type": "expert",
+            "url": null,
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1200000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-05/C0253/current",
+      "case_id": "CASE-05",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0253",
+          "source_id": "syn-C0253",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9040",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0255",
+          "source_id": "syn-C0255",
+          "source_type": "expert",
+          "url": null,
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0253",
+            "source_id": "syn-C0253",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9040",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0255",
+            "source_id": "syn-C0255",
+            "source_type": "expert",
+            "url": null,
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-05/C0254/current",
+      "case_id": "CASE-05",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "预测期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0254",
+          "source_id": "syn-C0254",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9041",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1300000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1300000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0254",
+            "source_id": "syn-C0254",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9041",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1300000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1300000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0254",
+            "source_id": "syn-C0254",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9041",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1300000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-06/C0256/current",
+      "case_id": "CASE-06",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0256",
+          "source_id": "syn-C0256",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9050",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0256",
+            "source_id": "syn-C0256",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9050",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0256",
+            "source_id": "syn-C0256",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9050",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-06/C0257/current",
+      "case_id": "CASE-06",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": null,
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0257",
+          "source_id": "syn-C0257",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9051",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0258",
+          "source_id": "syn-C0258",
+          "source_type": "expert",
+          "url": null,
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0257",
+            "source_id": "syn-C0257",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9051",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0258",
+            "source_id": "syn-C0258",
+            "source_type": "expert",
+            "url": null,
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "insufficient_scope",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "insufficient_scope",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-07/C0259/current",
+      "case_id": "CASE-07",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0259",
+          "source_id": "syn-C0259",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9060",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0262",
+          "source_id": "syn-C0262",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9062",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0262",
+            "source_id": "syn-C0262",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9062",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0262",
+            "source_id": "syn-C0262",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9062",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-07/C0260/current",
+      "case_id": "CASE-07",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "出货量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "出货量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0260",
+          "source_id": "syn-C0260",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9061",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0261",
+          "source_id": "syn-C0261",
+          "source_type": "expert",
+          "url": null,
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "950000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0260",
+            "source_id": "syn-C0260",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9061",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "950000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0261",
+            "source_id": "syn-C0261",
+            "source_type": "expert",
+            "url": null,
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "950000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-08/C0263/current",
+      "case_id": "CASE-08",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0263",
+          "source_id": "syn-C0263",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9070",
+          "source_date": "2026-01-15",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0264",
+          "source_id": "syn-C0264",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9070",
+          "source_date": "2026-07-01",
+          "source_version": null,
+          "revision_info": "同页更新：2025零售销量修订为108万",
+          "value": "1080000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0265",
+          "source_id": "syn-C0265",
+          "source_type": "expert",
+          "url": null,
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": "访谈确认看到修订稿",
+          "value": "1080000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [
+        {
+          "case_id": "CASE-08",
+          "record_id": "C0263",
+          "fact_version": "v1",
+          "effective_date": "2026-01-15",
+          "review_basis": "模拟批准原版。冻结输入中该网页记录日期为 2026-01-15，记载 1000000 件，并与之后的修订网页使用同一 URL。"
+        },
+        {
+          "case_id": "CASE-08",
+          "record_id": "C0264",
+          "fact_version": "v2",
+          "effective_date": "2026-07-01",
+          "review_basis": "模拟批准修订版。冻结输入中同一 URL 的更新记录日期为 2026-07-01，修订说明明确写明销量改为 108 万。不使用日期早于该网页修订记录的专家条目作为批准依据。"
+        }
+      ],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1080000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0264",
+            "source_id": "syn-C0264",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9070",
+            "source_date": "2026-07-01",
+            "source_version": null,
+            "revision_info": "同页更新：2025零售销量修订为108万",
+            "value": "1080000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1080000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0265",
+            "source_id": "syn-C0265",
+            "source_type": "expert",
+            "url": null,
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": "访谈确认看到修订稿",
+            "value": "1080000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "approved",
+          "published_value": "1080000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0264",
+            "source_id": "syn-C0264",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9070",
+            "source_date": "2026-07-01",
+            "source_version": null,
+            "revision_info": "同页更新：2025零售销量修订为108万",
+            "value": "1080000",
+            "unit": "件"
+          },
+          "fact_version": "v2",
+          "effective_date": "2026-07-01",
+          "review_basis": "模拟批准修订版。冻结输入中同一 URL 的更新记录日期为 2026-07-01，修订说明明确写明销量改为 108 万。不使用日期早于该网页修订记录的专家条目作为批准依据。"
+        },
+        "竞争格局": {
+          "status": "approved",
+          "published_value": "1080000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0264",
+            "source_id": "syn-C0264",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9070",
+            "source_date": "2026-07-01",
+            "source_version": null,
+            "revision_info": "同页更新：2025零售销量修订为108万",
+            "value": "1080000",
+            "unit": "件"
+          },
+          "fact_version": "v2",
+          "effective_date": "2026-07-01",
+          "review_basis": "模拟批准修订版。冻结输入中同一 URL 的更新记录日期为 2026-07-01，修订说明明确写明销量改为 108 万。不使用日期早于该网页修订记录的专家条目作为批准依据。"
+        }
+      }
+    },
+    {
+      "query_id": "CASE-08/C0263/2026-02-01",
+      "case_id": "CASE-08",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": "2026-02-01",
+      "candidate_evidence": [
+        {
+          "record_id": "C0263",
+          "source_id": "syn-C0263",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9070",
+          "source_date": "2026-01-15",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [
+        {
+          "case_id": "CASE-08",
+          "record_id": "C0263",
+          "fact_version": "v1",
+          "effective_date": "2026-01-15",
+          "review_basis": "模拟批准原版。冻结输入中该网页记录日期为 2026-01-15，记载 1000000 件，并与之后的修订网页使用同一 URL。"
+        }
+      ],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0263",
+            "source_id": "syn-C0263",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9070",
+            "source_date": "2026-01-15",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0263",
+            "source_id": "syn-C0263",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9070",
+            "source_date": "2026-01-15",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "approved",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0263",
+            "source_id": "syn-C0263",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9070",
+            "source_date": "2026-01-15",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": "v1",
+          "effective_date": "2026-01-15",
+          "review_basis": "模拟批准原版。冻结输入中该网页记录日期为 2026-01-15，记载 1000000 件，并与之后的修订网页使用同一 URL。"
+        },
+        "竞争格局": {
+          "status": "approved",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0263",
+            "source_id": "syn-C0263",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9070",
+            "source_date": "2026-01-15",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": "v1",
+          "effective_date": "2026-01-15",
+          "review_basis": "模拟批准原版。冻结输入中该网页记录日期为 2026-01-15，记载 1000000 件，并与之后的修订网页使用同一 URL。"
+        }
+      }
+    },
+    {
+      "query_id": "CASE-09/C0266/current",
+      "case_id": "CASE-09",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0266",
+          "source_id": "syn-C0266",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9080",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0266",
+            "source_id": "syn-C0266",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9080",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0266",
+            "source_id": "syn-C0266",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9080",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-09/C0267/current",
+      "case_id": "CASE-09",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "华东",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0267",
+          "source_id": "syn-C0267",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9081",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "350000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "350000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0267",
+            "source_id": "syn-C0267",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9081",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "350000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "350000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0267",
+            "source_id": "syn-C0267",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9081",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "350000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-09/C0268/current",
+      "case_id": "CASE-09",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "全球",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0268",
+          "source_id": "syn-C0268",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9082",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "5000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "5000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0268",
+            "source_id": "syn-C0268",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9082",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "5000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "5000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0268",
+            "source_id": "syn-C0268",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9082",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "5000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-10/C0269/current",
+      "case_id": "CASE-10",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0269",
+          "source_id": "syn-C0269",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9090",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0269",
+            "source_id": "syn-C0269",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9090",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0269",
+            "source_id": "syn-C0269",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9090",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-10/C0270/current",
+      "case_id": "CASE-10",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "线上渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0270",
+          "source_id": "syn-C0270",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9091",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "600000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0272",
+          "source_id": "syn-C0272",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9093",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "610000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "610000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0272",
+            "source_id": "syn-C0272",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9093",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "610000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "610000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0272",
+            "source_id": "syn-C0272",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9093",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "610000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-10/C0271/current",
+      "case_id": "CASE-10",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "线下渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0271",
+          "source_id": "syn-C0271",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9092",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "400000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "400000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0271",
+            "source_id": "syn-C0271",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9092",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "400000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "400000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0271",
+            "source_id": "syn-C0271",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9092",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "400000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-11/C0273/current",
+      "case_id": "CASE-11",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0273",
+          "source_id": "syn-C0273",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9100",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0274",
+          "source_id": "syn-C0274",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9101",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0275",
+          "source_id": "syn-C0275",
+          "source_type": "expert",
+          "url": null,
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [
+        {
+          "case_id": "CASE-11",
+          "record_id": "C0274",
+          "fact_version": "v1",
+          "effective_date": "2026-03-01",
+          "review_basis": "模拟批准统一单位后的值。直接由冻结原值复算，C0273 的 100 万件和 C0275 的 1 百万件均等于 C0274 的 1000000 件，三条记录的必需口径一致。"
+        }
+      ],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0274",
+            "source_id": "syn-C0274",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9101",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0275",
+            "source_id": "syn-C0275",
+            "source_type": "expert",
+            "url": null,
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "approved",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0274",
+            "source_id": "syn-C0274",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9101",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": "v1",
+          "effective_date": "2026-03-01",
+          "review_basis": "模拟批准统一单位后的值。直接由冻结原值复算，C0273 的 100 万件和 C0275 的 1 百万件均等于 C0274 的 1000000 件，三条记录的必需口径一致。"
+        },
+        "竞争格局": {
+          "status": "approved",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0274",
+            "source_id": "syn-C0274",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9101",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": "v1",
+          "effective_date": "2026-03-01",
+          "review_basis": "模拟批准统一单位后的值。直接由冻结原值复算，C0273 的 100 万件和 C0275 的 1 百万件均等于 C0274 的 1000000 件，三条记录的必需口径一致。"
+        }
+      }
+    },
+    {
+      "query_id": "CASE-12/C0276/current",
+      "case_id": "CASE-12",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0276",
+          "source_id": "syn-C0276",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9110",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0277",
+          "source_id": "syn-C0277",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9111",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1200000",
+          "unit": "件"
+        },
+        {
+          "record_id": "C0278",
+          "source_id": "syn-C0278",
+          "source_type": "expert",
+          "url": null,
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1200000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1200000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0277",
+            "source_id": "syn-C0277",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9111",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1200000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1200000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0278",
+            "source_id": "syn-C0278",
+            "source_type": "expert",
+            "url": null,
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1200000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "unresolved_conflict",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-12/C0279/current",
+      "case_id": "CASE-12",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": null,
+        "market_scope.region": "中国",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0279",
+          "source_id": "syn-C0279",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9112",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "1000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0279",
+            "source_id": "syn-C0279",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9112",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "1000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0279",
+            "source_id": "syn-C0279",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9112",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "1000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "insufficient_scope",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "insufficient_scope",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    },
+    {
+      "query_id": "CASE-12/C0280/current",
+      "case_id": "CASE-12",
+      "scope": {
+        "entity": "智能音箱市场",
+        "metric_definition": "零售销量",
+        "period": "2025自然年",
+        "market_scope.region": "全球",
+        "market_scope.product": "智能音箱",
+        "market_scope.channel": "全部渠道",
+        "market_scope.coverage": "全部零售市场",
+        "measurement_basis": "零售销量",
+        "value_nature": "历史期销量"
+      },
+      "as_of": null,
+      "candidate_evidence": [
+        {
+          "record_id": "C0280",
+          "source_id": "syn-C0280",
+          "source_type": "web",
+          "url": "https://example.invalid/a09/s9113",
+          "source_date": "2026-03-01",
+          "source_version": null,
+          "revision_info": null,
+          "value": "5000000",
+          "unit": "件"
+        }
+      ],
+      "applicable_reviews": [],
+      "R0": {
+        "行业特征": {
+          "status": "locally_selected",
+          "published_value": "5000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0280",
+            "source_id": "syn-C0280",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9113",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "5000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "locally_selected",
+          "published_value": "5000000",
+          "unit": "件",
+          "source": {
+            "record_id": "C0280",
+            "source_id": "syn-C0280",
+            "source_type": "web",
+            "url": "https://example.invalid/a09/s9113",
+            "source_date": "2026-03-01",
+            "source_version": null,
+            "revision_info": null,
+            "value": "5000000",
+            "unit": "件"
+          },
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      },
+      "R1": {
+        "行业特征": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        },
+        "竞争格局": {
+          "status": "under_review",
+          "published_value": null,
+          "unit": null,
+          "source": null,
+          "fact_version": null,
+          "effective_date": null,
+          "review_basis": null
+        }
+      }
+    }
+  ]
+}

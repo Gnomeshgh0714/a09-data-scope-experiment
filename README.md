@@ -26,14 +26,39 @@
 
 **边界（重要）：** 样本为合成数据，且复合口径方法按其自身规则构造样本——其 1.000 只能说明"流程在构造样本上按预期运行"（字段与标签一致性上界），**不构成真实业务准确率**。真实材料中的字段缺失、主体/指标别名、单位换算、历史修订等情形的验证，见评估报告第六节"下一步"。
 
+## 结论包图表：分场景 · 混淆矩阵 · 复用模拟
+
+数据均取自 `results/comparison-results.xlsx`（场景拆分 / 混淆矩阵 / 跨章节模拟三张工作表）。
+
+**分场景 Macro-F1** — 两种来源组合（公开—公开 / 公开—专家）下结论一致：基线同样失效：
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="results/scenario-split-dark.svg">
+  <img src="results/scenario-split-light.svg" alt="分场景 Macro-F1 双面板：S1 下 URL 0.095 / 数值 0.324 / 复合 1.000；S2 下 URL 0.100 / 数值 0.324 / 复合 1.000" width="640">
+</picture>
+
+**混淆矩阵** — 基线的错误模式一目了然：URL 基线从不预测 DUPLICATE/CONFLICT（两行全空）；数值基线把 18 对不同口径误判为 DUPLICATE、完全检测不到 CONFLICT；复合口径对角线全对：
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="results/confusion-matrix-dark.svg">
+  <img src="results/confusion-matrix-light.svg" alt="三方法 4×4 混淆矩阵热力图：URL 基线预测集中在 DIF/UNC；数值基线 18 对误判为 DUP；复合口径对角线 30/30/30/30" width="1000">
+</picture>
+
+**跨章节复用模拟（R0/R1）** — 24 条查询逐条对照：R0（各章独立选数）每条都发布点值，其中 CASE-07/C0260 两章选值不一致（95万 vs 100万）；R1（共享口径与审核状态）仅 3 条发布共享确认值，其余 21 条保留冲突/审核中/口径不足状态，不发布点值：
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="results/reuse-simulation-dark.svg">
+  <img src="results/reuse-simulation-light.svg" alt="24 条查询的 R0/R1 结果条带图：R0 全部发布点值（1 条橙色不一致）；R1 仅 3 条绿色发布确认值，其余灰色不发布" width="640">
+</picture>
+
 ## 目录结构
 
 | 目录 | 内容 |
 |---|---|
 | `method/` | 实验方法：三模式对照器 `scripts/compare.py`、独立评价器 `scripts/evaluate.py`、输入输出契约 `CONTRACT.md`、12 项单元测试、12 对校准样例 |
 | `samples/` | 冻结样本：`sample-input.json`（不含答案）、`gold-labels.json`（金标准）、标注规则 `annotation-guide.md`、可复现生成脚本与只读自检脚本 |
-| `results/` | 结论：评估报告、逐对结果表（`comparison-results.xlsx`）、三模式预测 `predictions.json`、评价输出 `evaluation.json`、跨章节复用模拟 `reuse-results.json` |
-| `assets/` | 主结果图表（SVG，含明暗两版，随主题切换） |
+| `results/` | 结论：评估报告、逐对结果表（`comparison-results.xlsx`）、三模式预测 `predictions.json`、评价输出 `evaluation.json`、跨章节复用模拟 `reuse-results.json`、三张结果图表（SVG 明暗两版，数据取自 xlsx） |
+| `assets/` | 主结果总览图表（SVG，含明暗两版，随主题切换） |
 
 ## 复现步骤
 

@@ -59,6 +59,7 @@
 | `samples/` | 冻结样本：`sample-input.json`（不含答案）、`gold-labels.json`（金标准）、标注规则 `annotation-guide.md`、可复现生成脚本与只读自检脚本 |
 | `results/` | 结论：评估报告、逐对结果表（`comparison-results.xlsx`）、三模式预测 `predictions.json`、评价输出 `evaluation.json`、跨章节复用模拟 `reuse-results.json`、三张结果图表（SVG 明暗两版，数据取自 xlsx） |
 | `assets/` | 主结果总览图表（SVG，含明暗两版，随主题切换） |
+| `tools/` | 图表生成脚本：从 `results/comparison-results.xlsx` 重新生成 results/ 下六张 SVG（确定性输出，无时间戳） |
 
 ## 复现步骤
 
@@ -78,6 +79,10 @@ python ../method/scripts/evaluate.py --predictions pred.json --gold gold-labels.
 # 4) 方法单元测试（12 项）
 cd ../method
 python -m unittest discover -s tests -v
+
+# 5) 可选：重新生成 results/ 下的结果图表（需 openpyxl）
+cd ..
+python tools/make_results_charts.py
 ```
 
 预测文件记录 `input_sha256` 与 `rule_version`，可追溯运行对象；`sample-input.json` 与 `gold-labels.json` 以 SHA256 冻结（见 `samples/sample-manifest.json`），任何改动必须升版本重建。

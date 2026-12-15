@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t2 d2" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <title id="t2">误差画像：三类关键指标的分组对照</title>
+  <desc id="d2">三面板柱状图。误合并率：URL 基线 1.7%，数值基线 60%，复合口径 0%。漏分组率：URL 基线 100%，数值基线 50%，复合口径 0%。冲突召回：URL 基线 0%，数值基线 0%，复合口径 100%。</desc>
+  <rect width="900" height="360" fill="#191919"/>
+  <text x="32" y="34" font-size="16" font-weight="600" fill="#efefef">误差画像：三种方法错在哪里</text>
+  <text x="32" y="56" font-size="12" fill="#9c9c9c">冻结输入 · 120 对（分母均为 60 对）· 误合并与漏分组越低越好，冲突召回越高越好</text>
+  <!-- panel gridlines -->
+  <g stroke="#303030" stroke-width="1">
+    <line x1="80" y1="110" x2="280" y2="110"/><line x1="80" y1="160" x2="280" y2="160"/><line x1="80" y1="210" x2="280" y2="210"/><line x1="80" y1="260" x2="280" y2="260"/>
+    <line x1="360" y1="110" x2="560" y2="110"/><line x1="360" y1="160" x2="560" y2="160"/><line x1="360" y1="210" x2="560" y2="210"/><line x1="360" y1="260" x2="560" y2="260"/>
+    <line x1="640" y1="110" x2="840" y2="110"/><line x1="640" y1="160" x2="840" y2="160"/><line x1="640" y1="210" x2="840" y2="210"/><line x1="640" y1="260" x2="840" y2="260"/>
+  </g>
+  <g stroke="#474747" stroke-width="1">
+    <line x1="80" y1="310" x2="280" y2="310"/><line x1="360" y1="310" x2="560" y2="310"/><line x1="640" y1="310" x2="840" y2="310"/>
+  </g>
+  <g font-size="11" fill="#9c9c9c" text-anchor="end" style="font-variant-numeric: tabular-nums">
+    <text x="72" y="114">100%</text>
+    <text x="72" y="164">75%</text>
+    <text x="72" y="214">50%</text>
+    <text x="72" y="264">25%</text>
+    <text x="72" y="314">0</text>
+  </g>
+  <g font-size="13" font-weight="600" fill="#efefef" text-anchor="middle">
+    <text x="180" y="94">误合并率</text>
+    <text x="460" y="94">漏分组率</text>
+    <text x="740" y="94">冲突召回</text>
+  </g>
+  <!-- panel 1 误合并率: 1.7% / 60% / 0% -->
+  <rect x="113" y="306.6" width="24" height="3.4" fill="#338ced"/>
+  <path d="M173,310 L173,194 Q173,190 177,190 L193,190 Q197,190 197,194 L197,310 Z" fill="#338ced"/>
+  <g font-size="12" font-weight="600" fill="#efefef" text-anchor="middle" style="font-variant-numeric: tabular-nums">
+    <text x="125" y="298.6">1.7%</text>
+    <text x="185" y="182">60%</text>
+    <text x="245" y="302">0%</text>
+  </g>
+  <!-- panel 2 漏分组率: 100% / 50% / 0% -->
+  <path d="M393,310 L393,114 Q393,110 397,110 L413,110 Q417,110 417,114 L417,310 Z" fill="#338ced"/>
+  <path d="M453,310 L453,214 Q453,210 457,210 L473,210 Q477,210 477,214 L477,310 Z" fill="#338ced"/>
+  <g font-size="12" font-weight="600" fill="#efefef" text-anchor="middle" style="font-variant-numeric: tabular-nums">
+    <text x="405" y="102">100%</text>
+    <text x="465" y="202">50%</text>
+    <text x="525" y="302">0%</text>
+  </g>
+  <!-- panel 3 冲突召回: 0% / 0% / 100% -->
+  <path d="M793,310 L793,114 Q793,110 797,110 L813,110 Q817,110 817,114 L817,310 Z" fill="#338ced"/>
+  <g font-size="12" font-weight="600" fill="#efefef" text-anchor="middle" style="font-variant-numeric: tabular-nums">
+    <text x="685" y="302">0%</text>
+    <text x="745" y="302">0%</text>
+    <text x="805" y="102">100%</text>
+  </g>
+  <!-- x labels -->
+  <g font-size="13" fill="#9c9c9c" text-anchor="middle">
+    <text x="125" y="336">URL</text><text x="185" y="336">数值</text><text x="245" y="336">复合</text>
+    <text x="405" y="336">URL</text><text x="465" y="336">数值</text><text x="525" y="336">复合</text>
+    <text x="685" y="336">URL</text><text x="745" y="336">数值</text><text x="805" y="336">复合</text>
+  </g>
+</svg>

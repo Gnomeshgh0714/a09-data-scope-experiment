@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t1 d1" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <title id="t1">三方法 Macro-F1 对照</title>
+  <desc id="d1">柱状图：URL 基线 0.162，数值基线 0.324，复合口径 1.000。冻结输入 120 对人工标注记录对。</desc>
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="32" y="34" font-size="16" font-weight="600" fill="#191919">三方法 Macro-F1 对照</text>
+  <text x="32" y="56" font-size="12" fill="#666666">冻结输入 · 120 对（2026-12-11）· 复合口径 1.000 为合成样本构造上界，非真实业务准确率</text>
+  <g stroke="#e7e7e7" stroke-width="1">
+    <line x1="80" y1="96" x2="600" y2="96"/>
+    <line x1="80" y1="146" x2="600" y2="146"/>
+    <line x1="80" y1="196" x2="600" y2="196"/>
+    <line x1="80" y1="246" x2="600" y2="246"/>
+  </g>
+  <g font-size="11" fill="#666666" text-anchor="end" style="font-variant-numeric: tabular-nums">
+    <text x="72" y="100">1.0</text>
+    <text x="72" y="150">0.75</text>
+    <text x="72" y="200">0.5</text>
+    <text x="72" y="250">0.25</text>
+    <text x="72" y="300">0</text>
+  </g>
+  <line x1="80" y1="296" x2="600" y2="296" stroke="#c2c2c2" stroke-width="1"/>
+  <path d="M178,296 L178,267.6 Q178,263.6 182,263.6 L198,263.6 Q202,263.6 202,267.6 L202,296 Z" fill="#257de0"/>
+  <path d="M323,296 L323,235.2 Q323,231.2 327,231.2 L343,231.2 Q347,231.2 347,235.2 L347,296 Z" fill="#257de0"/>
+  <path d="M468,296 L468,100 Q468,96 472,96 L488,96 Q492,96 492,100 L492,296 Z" fill="#257de0"/>
+  <g font-size="13" font-weight="600" fill="#191919" text-anchor="middle" style="font-variant-numeric: tabular-nums">
+    <text x="190" y="253.6">0.162</text>
+    <text x="335" y="221.2">0.324</text>
+    <text x="480" y="86">1.000</text>
+  </g>
+  <g font-size="13" fill="#666666" text-anchor="middle">
+    <text x="190" y="322">URL 基线</text>
+    <text x="335" y="322">数值基线</text>
+    <text x="480" y="322">复合口径</text>
+  </g>
+</svg>

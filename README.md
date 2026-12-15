@@ -6,6 +6,16 @@
 
 ## 主结果（冻结输入 · 2026-12-11）
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/macro-f1-dark.svg">
+  <img src="assets/macro-f1-light.svg" alt="三方法 Macro-F1 柱状图：URL 基线 0.162，数值基线 0.324，复合口径 1.000" width="640">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/error-profile-dark.svg">
+  <img src="assets/error-profile-light.svg" alt="误差画像三面板：误合并率 URL 1.7% / 数值 60% / 复合 0%；漏分组率 URL 100% / 数值 50% / 复合 0%；冲突召回 URL 0% / 数值 0% / 复合 100%" width="900">
+</picture>
+
 | 方法 | Macro-F1 | 误合并 | 漏分组 | 冲突召回 |
 |---|---:|---:|---:|---:|
 | URL 基线（按链接归组） | 0.162 | 1.7% | 100% | 0% |
@@ -23,6 +33,7 @@
 | `method/` | 实验方法：三模式对照器 `scripts/compare.py`、独立评价器 `scripts/evaluate.py`、输入输出契约 `CONTRACT.md`、12 项单元测试、12 对校准样例 |
 | `samples/` | 冻结样本：`sample-input.json`（不含答案）、`gold-labels.json`（金标准）、标注规则 `annotation-guide.md`、可复现生成脚本与只读自检脚本 |
 | `results/` | 结论：评估报告、逐对结果表（`comparison-results.xlsx`）、三模式预测 `predictions.json`、评价输出 `evaluation.json`、跨章节复用模拟 `reuse-results.json` |
+| `assets/` | 主结果图表（SVG，含明暗两版，随主题切换） |
 
 ## 复现步骤
 
@@ -47,6 +58,19 @@ python -m unittest discover -s tests -v
 预测文件记录 `input_sha256` 与 `rule_version`，可追溯运行对象；`sample-input.json` 与 `gold-labels.json` 以 SHA256 冻结（见 `samples/sample-manifest.json`），任何改动必须升版本重建。
 
 ## 实验设计要点
+
+四类互斥标签的判定顺序（先口径差、再信息不足、最后才在同口径下比数值）：
+
+```mermaid
+flowchart TD
+    Q0[两条记录] --> Q1{存在已知且影响可比性的口径差异?}
+    Q1 -- 是 --> DIF["DIFFERENT_SCOPE｜不同口径<br/>分开管理，不合并"]
+    Q1 -- 否 --> Q2{必要口径或可比数值信息不足?}
+    Q2 -- 是 --> UNC["UNCERTAIN｜信息不足<br/>补证或转人工复核，不强行合并"]
+    Q2 -- 否 --> Q3{可比数值一致?}
+    Q3 -- 是 --> DUP["DUPLICATE｜同口径同值<br/>同一事实组，保留多来源"]
+    Q3 -- 否 --> CON["CONFLICT｜同口径异值<br/>同一事实组，保留候选值，人工复核"]
+```
 
 - **金标准隔离**：实验运行方只获取输入（并剥离构造意图元数据），金标准由评价方独立持有，运行前不得读取答案调参。
 - **公平对照**：三模式接收完全相同的输入；URL/数值基线不得额外使用复合口径；精确点值比较，不做同义词推断、单位换算与舍入容差。
